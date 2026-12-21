@@ -14,7 +14,7 @@ export interface AuthUser {
   lastName: string;
   role: UserRole;
   status: UserStatus;
-  isDemo?: boolean;
+  isDemo: boolean;
 }
 
 export interface LoginRequest {
