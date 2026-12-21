@@ -4,19 +4,22 @@ import type {
   LoginRequest,
   RegisterRequest,
   AuthResponse,
+  RegisterResponse,
 } from "./auth.types";
 
 describe("Auth types", () => {
-  it("should accept a valid AuthUser", () => {
-    const user: AuthUser = {
-      id: "user-1",
-      email: "test@example.com",
-      firstName: "Test",
-      lastName: "User",
-      role: "CANDIDATE",
-    };
+  const user: AuthUser = {
+    id: "user-1",
+    email: "test@example.com",
+    firstName: "Test",
+    lastName: "User",
+    role: "CANDIDATE",
+    status: "ACTIVE",
+    isDemo: false,
+  };
 
-    expect(user.email).toBe("test@example.com");
+  it("should accept a valid AuthUser", () => {
+    expect(user.status).toBe("ACTIVE");
   });
 
   it("should accept valid authentication requests and responses", () => {
@@ -33,17 +36,27 @@ describe("Auth types", () => {
     };
 
     const response: AuthResponse = {
-      user: {
-        id: "user-1",
-        email: register.email,
-        firstName: register.firstName,
-        lastName: register.lastName,
-        role: register.role,
-      },
+      user,
       accessToken: "test-token",
     };
 
     expect(login.email).toBe(register.email);
     expect(response.user.id).toBe("user-1");
+  });
+
+  it("should accept a valid registration response", () => {
+    const response: RegisterResponse = {
+      user: {
+        id: "user-1",
+        email: "test@example.com",
+        firstName: "Test",
+        lastName: "User",
+        role: "CANDIDATE",
+        status: "PENDING",
+      },
+      message: "Registration successful.",
+    };
+
+    expect(response.user.status).toBe("PENDING");
   });
 });
