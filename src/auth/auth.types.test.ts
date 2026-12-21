@@ -10,18 +10,18 @@ describe("Auth types", () => {
   it("should accept a valid AuthUser", () => {
     const user: AuthUser = {
       id: "user-1",
-      email: "test@matchit.com",
+      email: "test@example.com",
       firstName: "Test",
       lastName: "User",
       role: "CANDIDATE",
     };
 
-    expect(user.email).toBe("test@matchit.com");
+    expect(user.email).toBe("test@example.com");
   });
 
   it("should accept valid authentication requests and responses", () => {
     const login: LoginRequest = {
-      email: "test@matchit.com",
+      email: "test@example.com",
       password: "password123",
     };
 
