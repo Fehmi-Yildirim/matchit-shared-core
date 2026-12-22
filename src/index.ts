@@ -3,3 +3,4 @@ export * from "./users";
 export * from "./candidates";
 export * from "./skills";
 export * from "./jobs";
+export * from "./companies";
