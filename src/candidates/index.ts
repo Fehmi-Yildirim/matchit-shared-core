@@ -1,2 +1,3 @@
 export * from "./candidate.types";
 export * from "./work-experience.types";
+export * from "./education.types";
