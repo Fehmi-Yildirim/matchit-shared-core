@@ -6,3 +6,4 @@ export * from "./jobs";
 export * from "./companies";
 export * from "./applications";
 export * from "./matching";
+export * from "./notifications";
