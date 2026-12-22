@@ -11,3 +11,4 @@ export * from "./dashboard";
 export * from "./content";
 export * from "./cv-builder";
 export * from "./recruiters";
+export * from "./settings";
