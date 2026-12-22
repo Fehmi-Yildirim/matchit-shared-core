@@ -8,3 +8,4 @@ export * from "./applications";
 export * from "./matching";
 export * from "./notifications";
 export * from "./dashboard";
+export * from "./content";
