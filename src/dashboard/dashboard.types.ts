@@ -1,5 +1,6 @@
 import type { UserStatus } from "../auth/auth.types";
 import type { ApplicationStatus } from "../applications/application.types";
+import type { SkillCategory } from "../candidates/candidate-skill.types";
 import type { JobEmploymentType, JobStatus, WorkMode } from "../jobs/job.types";
 
 export interface DashboardCompany {
@@ -41,7 +42,7 @@ export interface CandidateDashboardSkill {
   skill: {
     id: string;
     name: string;
-    category: string;
+    category: SkillCategory;
   };
 }
 
