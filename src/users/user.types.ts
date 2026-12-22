@@ -23,4 +23,10 @@ export interface UpdateUserRequest {
   lastName: string;
 }
 
+export interface AdminUpdateUserRequest {
+  email?: string;
+  role?: UserRole;
+  status?: UserStatus;
+}
+
 export type UserResponse = User;

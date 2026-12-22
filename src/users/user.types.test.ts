@@ -4,6 +4,7 @@ import type {
   UserProfile,
   UpdateUserRequest,
   UserResponse,
+  AdminUpdateUserRequest,
 } from "../index";
 
 describe("User types", () => {
@@ -61,5 +62,17 @@ describe("User types", () => {
     };
 
     expect(response.id).toBe("user-1");
+  });
+
+  it("should support an admin user update", () => {
+    const update: AdminUpdateUserRequest = {
+      email: "updated@example.com",
+      role: "RECRUITER",
+      status: "ACTIVE",
+    };
+
+    expect(update.email).toBe("updated@example.com");
+    expect(update.role).toBe("RECRUITER");
+    expect(update.status).toBe("ACTIVE");
   });
 });
