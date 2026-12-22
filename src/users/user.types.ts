@@ -17,3 +17,10 @@ export interface User extends UserBase {
 export interface UserProfile extends User {
   isDemo: boolean;
 }
+
+export interface UpdateUserRequest {
+  firstName: string;
+  lastName: string;
+}
+
+export type UserResponse = User;
